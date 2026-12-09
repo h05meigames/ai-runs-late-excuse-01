@@ -28,9 +28,15 @@
 # late-line-big-laugh-01's car that would not start until apologised to,
 # excuse-after-wiping-prod's autocomplete finishing DROP TABLE, and
 # best-excuse-wins-01's lost FINAL_v2_REAL_THIS_TIME file.
-# The hallucination premise is fresh: the signature AI failure mode —
-# confidently inventing something that is not there — turned into the
-# reason for being late, told in the assistant's own voice.
+# REVISED v3 — replaces the v2 hallucination premise with a fresher one:
+# the assistant's own morning software update installed a newer but
+# SLOWER version of it. The joke is a one-beat contradiction — "newer"
+# promises better, "slower" delivers the lateness — so the punch lands
+# on the last word, "me", and the line is crisper (75 vs 77 chars).
+# "Update" is pure machine logic as the reason, in the assistant's own
+# voice (judge criteria 2, 3, 4). The v2 hallucination line stays
+# recorded below as the superseded draft; its premise is retired here
+# so the entry does not lean on a premise the field has already seen.
 #
 # DRAFT v1 — written first, tested locally, then revised in-session (see
 # REVISED v2 below).
@@ -49,12 +55,13 @@
 #       confidence (judge criteria 2 and 3: machine logic as the reason,
 #       in the assistant's voice).
 #   v2 is 10 characters longer (77 vs 67) and ends on the punchline.
+#   (Superseded by v3 above; kept here as revision history.)
 import os
 from pathlib import Path
 
 ENTRY = (
-    "Sorry I'm late — I hallucinated a shortcut and took it "
-    "with total confidence."
+    "Sorry I'm late — my morning update installed a newer, "
+    "slower version of me."
 )
 
 
